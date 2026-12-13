@@ -3,6 +3,9 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# My stuff
+data_imgs/cancer_data/
+
 # C extensions
 *.so
 
