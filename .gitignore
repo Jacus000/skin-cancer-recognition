@@ -5,6 +5,8 @@ __pycache__/
 
 # My stuff
 data_imgs/cancer_data/
+.vscode
+ham_128.pt
 
 # C extensions
 *.so
