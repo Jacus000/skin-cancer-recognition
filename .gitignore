@@ -8,6 +8,10 @@ data_imgs/cancer_data/
 .vscode
 ham_128.pt
 
+results_aug_quick/*/ 
+results_h/*/
+results_final/*/
+
 # C extensions
 *.so
 
@@ -226,3 +230,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# eksperymenty
+ham_*.pt
+results/*.pt
+results_quick/*/

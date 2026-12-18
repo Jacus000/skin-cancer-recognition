@@ -1,0 +1,416 @@
+{
+  "name": "r18p_lr3e-4",
+  "config": {
+    "data": "ham_128.pt",
+    "size": 128,
+    "seeds": [
+      0
+    ],
+    "epochs": 30,
+    "patience": 10,
+    "batch_size": 64,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "select_metric": "macro_f1",
+    "loss": "ce",
+    "oversample": false,
+    "aug": true,
+    "amp": true,
+    "arch": "resnet18",
+    "pretrained": true,
+    "channels": [
+      32,
+      64,
+      128,
+      256
+    ],
+    "kernel_sizes": 3,
+    "convs_per_block": 1,
+    "pooling": "max",
+    "batch_norm": false,
+    "bn_position": "before_act",
+    "conv_dropout": 0.0,
+    "head": "gap",
+    "hidden": [
+      256
+    ],
+    "fc_dropout": 0.0,
+    "activation": "relu",
+    "name": "r18p_lr3e-4"
+  },
+  "params": 11180103,
+  "macs": 592186880,
+  "classes": [
+    "Actinic keratoses",
+    "Basal cell carcinoma",
+    "Benign keratosis-like lesions ",
+    "Dermatofibroma",
+    "Melanocytic nevi",
+    "Melanoma",
+    "Vascular lesions"
+  ],
+  "runs": [
+    {
+      "seed": 0,
+      "best_epoch": 6,
+      "history": [
+        {
+          "epoch": 1,
+          "lr": 0.00029917828430524096,
+          "train_loss": 0.7459352632586875,
+          "train_acc": 0.732521847690387,
+          "val_loss": 0.5652976033097122,
+          "val_acc": 0.7972551466001248,
+          "val_balanced_acc": 0.6512895384144064,
+          "val_macro_f1": 0.6267054552195924,
+          "val_mel_recall": 0.4606741573033708
+        },
+        {
+          "epoch": 2,
+          "lr": 0.0002967221401100708,
+          "train_loss": 0.5312697493032867,
+          "train_acc": 0.8057116104868914,
+          "val_loss": 0.5810536594593145,
+          "val_acc": 0.7804117280099813,
+          "val_balanced_acc": 0.6070580380827263,
+          "val_macro_f1": 0.6121167067045061,
+          "val_mel_recall": 0.601123595505618
+        },
+        {
+          "epoch": 3,
+          "lr": 0.00029265847744427303,
+          "train_loss": 0.47535576341155167,
+          "train_acc": 0.8236579275905118,
+          "val_loss": 0.5893918095122853,
+          "val_acc": 0.7916406737367436,
+          "val_balanced_acc": 0.5227289564477179,
+          "val_macro_f1": 0.5402460955845549,
+          "val_mel_recall": 0.30337078651685395
+        },
+        {
+          "epoch": 4,
+          "lr": 0.0002870318186463901,
+          "train_loss": 0.435906509483947,
+          "train_acc": 0.8384831460674157,
+          "val_loss": 0.7089704795509892,
+          "val_acc": 0.7922645040548971,
+          "val_balanced_acc": 0.4879961165365591,
+          "val_macro_f1": 0.5564135615579884,
+          "val_mel_recall": 0.398876404494382
+        },
+        {
+          "epoch": 5,
+          "lr": 0.0002799038105676658,
+          "train_loss": 0.40820859143796484,
+          "train_acc": 0.8442571785268415,
+          "val_loss": 0.5389788396196371,
+          "val_acc": 0.810979413599501,
+          "val_balanced_acc": 0.6224156561144484,
+          "val_macro_f1": 0.6305362728792805,
+          "val_mel_recall": 0.3539325842696629
+        },
+        {
+          "epoch": 6,
+          "lr": 0.0002713525491562421,
+          "train_loss": 0.3607748285140586,
+          "train_acc": 0.8598626716604245,
+          "val_loss": 0.5214714840361273,
+          "val_acc": 0.810979413599501,
+          "val_balanced_acc": 0.672484837472057,
+          "val_macro_f1": 0.6741218272854862,
+          "val_mel_recall": 0.4887640449438202
+        },
+        {
+          "epoch": 7,
+          "lr": 0.00026147172382160914,
+          "train_loss": 0.32225453570838575,
+          "train_acc": 0.8759363295880149,
+          "val_loss": 0.5442756791265028,
+          "val_acc": 0.8072364316905801,
+          "val_balanced_acc": 0.650183687962494,
+          "val_macro_f1": 0.6576949810046101,
+          "val_mel_recall": 0.5561797752808989
+        },
+        {
+          "epoch": 8,
+          "lr": 0.00025036959095382875,
+          "train_loss": 0.29883218898011205,
+          "train_acc": 0.8854556803995006,
+          "val_loss": 0.6344654457463522,
+          "val_acc": 0.7928883343730505,
+          "val_balanced_acc": 0.5849818192163966,
+          "val_macro_f1": 0.6096859022581499,
+          "val_mel_recall": 0.4438202247191011
+        },
+        {
+          "epoch": 9,
+          "lr": 0.000238167787843871,
+          "train_loss": 0.2824505397889498,
+          "train_acc": 0.8946629213483146,
+          "val_loss": 0.5806812438381811,
+          "val_acc": 0.8091079226450405,
+          "val_balanced_acc": 0.6219160758899979,
+          "val_macro_f1": 0.6298848598999047,
+          "val_mel_recall": 0.42696629213483145
+        },
+        {
+          "epoch": 10,
+          "lr": 0.00022500000000000002,
+          "train_loss": 0.2688225064980106,
+          "train_acc": 0.9010611735330837,
+          "val_loss": 0.5599241691013462,
+          "val_acc": 0.8228321896444167,
+          "val_balanced_acc": 0.6475374224466955,
+          "val_macro_f1": 0.6659294563273682,
+          "val_mel_recall": 0.4606741573033708
+        },
+        {
+          "epoch": 11,
+          "lr": 0.0002110104964613701,
+          "train_loss": 0.22772591576891743,
+          "train_acc": 0.9165106117353309,
+          "val_loss": 0.5738260985090073,
+          "val_acc": 0.8296943231441049,
+          "val_balanced_acc": 0.6452881983007569,
+          "val_macro_f1": 0.6695415401403836,
+          "val_mel_recall": 0.4887640449438202
+        },
+        {
+          "epoch": 12,
+          "lr": 0.00019635254915624216,
+          "train_loss": 0.20513831086447473,
+          "train_acc": 0.9224406991260924,
+          "val_loss": 0.5748251387274272,
+          "val_acc": 0.8184653774173425,
+          "val_balanced_acc": 0.6053039771201447,
+          "val_macro_f1": 0.6393486996126836,
+          "val_mel_recall": 0.5730337078651685
+        },
+        {
+          "epoch": 13,
+          "lr": 0.00018118675362266393,
+          "train_loss": 0.16953036025371146,
+          "train_acc": 0.9374219725343321,
+          "val_loss": 0.6475476699922506,
+          "val_acc": 0.8140985651902682,
+          "val_balanced_acc": 0.6518213387917229,
+          "val_macro_f1": 0.6733429211664461,
+          "val_mel_recall": 0.33146067415730335
+        },
+        {
+          "epoch": 14,
+          "lr": 0.0001656792694901481,
+          "train_loss": 0.15319072995590657,
+          "train_acc": 0.9435081148564295,
+          "val_loss": 0.6912902158569412,
+          "val_acc": 0.7991266375545851,
+          "val_balanced_acc": 0.6156418376510472,
+          "val_macro_f1": 0.629394296754507,
+          "val_mel_recall": 0.6292134831460674
+        },
+        {
+          "epoch": 15,
+          "lr": 0.0001500000000000001,
+          "train_loss": 0.15611788431431323,
+          "train_acc": 0.9438202247191011,
+          "val_loss": 0.636114811198234,
+          "val_acc": 0.8153462258265751,
+          "val_balanced_acc": 0.7031179063857118,
+          "val_macro_f1": 0.6735603372456332,
+          "val_mel_recall": 0.5224719101123596
+        },
+        {
+          "epoch": 16,
+          "lr": 0.00013432073050985205,
+          "train_loss": 0.13920242431458463,
+          "train_acc": 0.9481897627965044,
+          "val_loss": 0.6462362735106361,
+          "val_acc": 0.8228321896444167,
+          "val_balanced_acc": 0.6365340798372702,
+          "val_macro_f1": 0.6573608875302887,
+          "val_mel_recall": 0.42696629213483145
+        }
+      ],
+      "val": {
+        "acc": 0.810979413599501,
+        "balanced_acc": 0.672484837472057,
+        "macro_f1": 0.6741218272854862,
+        "recall_per_class": {
+          "Actinic keratoses": 0.4423076923076923,
+          "Basal cell carcinoma": 0.7195121951219512,
+          "Benign keratosis-like lesions ": 0.5738636363636364,
+          "Dermatofibroma": 0.6842105263157895,
+          "Melanocytic nevi": 0.9291705498602051,
+          "Melanoma": 0.4887640449438202,
+          "Vascular lesions": 0.8695652173913043
+        },
+        "f1_per_class": {
+          "Actinic keratoses": 0.5111111111111111,
+          "Basal cell carcinoma": 0.6310160427807486,
+          "Benign keratosis-like lesions ": 0.6516129032258065,
+          "Dermatofibroma": 0.6500000000000001,
+          "Melanocytic nevi": 0.9030797101449276,
+          "Melanoma": 0.5386996904024768,
+          "Vascular lesions": 0.8333333333333333
+        },
+        "confusion_matrix": [
+          [
+            23,
+            11,
+            4,
+            2,
+            9,
+            3,
+            0
+          ],
+          [
+            2,
+            59,
+            6,
+            1,
+            14,
+            0,
+            0
+          ],
+          [
+            5,
+            11,
+            101,
+            3,
+            43,
+            11,
+            2
+          ],
+          [
+            1,
+            2,
+            0,
+            13,
+            3,
+            0,
+            0
+          ],
+          [
+            1,
+            13,
+            13,
+            2,
+            997,
+            44,
+            3
+          ],
+          [
+            6,
+            9,
+            10,
+            0,
+            66,
+            87,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            20
+          ]
+        ],
+        "mel_recall": 0.4887640449438202,
+        "loss": 0.5214714840361273
+      },
+      "test": {
+        "acc": 0.8228542914171657,
+        "balanced_acc": 0.6249826582711845,
+        "macro_f1": 0.6275803542053203,
+        "recall_per_class": {
+          "Actinic keratoses": 0.3181818181818182,
+          "Basal cell carcinoma": 0.7961165048543689,
+          "Benign keratosis-like lesions ": 0.6,
+          "Dermatofibroma": 0.5652173913043478,
+          "Melanocytic nevi": 0.9552572706935123,
+          "Melanoma": 0.45045045045045046,
+          "Vascular lesions": 0.6896551724137931
+        },
+        "f1_per_class": {
+          "Actinic keratoses": 0.3888888888888889,
+          "Basal cell carcinoma": 0.6586345381526104,
+          "Benign keratosis-like lesions ": 0.6616541353383458,
+          "Dermatofibroma": 0.5416666666666667,
+          "Melanocytic nevi": 0.9262472885032538,
+          "Melanoma": 0.5263157894736842,
+          "Vascular lesions": 0.6896551724137931
+        },
+        "confusion_matrix": [
+          [
+            21,
+            25,
+            5,
+            6,
+            4,
+            5,
+            0
+          ],
+          [
+            5,
+            82,
+            3,
+            0,
+            10,
+            2,
+            1
+          ],
+          [
+            9,
+            14,
+            132,
+            2,
+            42,
+            17,
+            4
+          ],
+          [
+            2,
+            0,
+            2,
+            13,
+            5,
+            1,
+            0
+          ],
+          [
+            2,
+            5,
+            18,
+            1,
+            1281,
+            32,
+            2
+          ],
+          [
+            3,
+            14,
+            19,
+            3,
+            81,
+            100,
+            2
+          ],
+          [
+            0,
+            6,
+            0,
+            0,
+            2,
+            1,
+            20
+          ]
+        ],
+        "mel_recall": 0.45045045045045046,
+        "loss": 0.5445862990653444
+      }
+    }
+  ]
+}
